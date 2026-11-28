@@ -1,0 +1,48 @@
+# Secrets and credentials
+google_token.json
+google_client_secret.json
+google_oauth_pending.json
+client_secret*.json
+*.json.bak
+*.bak-readonly
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Private keys
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Hermes local state
+.hermes/
+core.*
+state.db
+state.db-*
+runs_idempotency.db
+runs_idempotency.db-*
+response_store.db
+response_store.db-*
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+*~
+Thumbs.db
+
+# Logs
+*.log
+logs/
